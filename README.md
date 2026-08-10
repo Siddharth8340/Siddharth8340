@@ -20,10 +20,12 @@
 * Java
 * Python
 * SQL
-* 
+  
 ### Web Development
 * HTML
 * CSS
+* Javascript
+* React.js
 * PHP
 * MySQL
 
@@ -38,8 +40,6 @@
 ### 🚦 E-Challan for Traffic Violation System
 A web-based application developed using PHP and MySQL to manage traffic violations digitally.
 **Tech Stack:** HTML, CSS, PHP, MySQL
-🔗 Repository:
-https://github.com/Siddharth8340/E-challan-for-traffic-violation
 
 ### 🎙️ Audio Emotion Classification
 Machine Learning project that classifies human emotions from speech audio using Python and Deep Learning.
@@ -56,10 +56,5 @@ Machine Learning project that classifies human emotions from speech audio using 
 * 📧 Email: [siddugunjala@gmail.com](mailto:siddugunjala@gmail.com)
 * 💻 GitHub: https://github.com/Siddharth8340
 * 🔗 LinkedIn:https://www.linkedin.com/in/gunjala-siddharth-028000382
-
-### Languages Known
-* Telugu (Native)
-* English (Professional)
-* Hindi (Conversational)
 
 ⭐ Thanks for visiting my profile!
