@@ -1,6 +1,6 @@
 # Hi 👋, I'm Siddharth Gunjala
 
-### Computer Science Student |  Frontend Developer | Full Stack Developer  | Aspiring Software Developer 
+### Computer Science Student |  Frontend Developer | Full Stack Developer  | Software Developer 
 
 🎓 Computer Science Engineering Student at Sathyabama University (2022–2026)
 
@@ -9,15 +9,12 @@
 * 🎓 BE Computer Science and Engineering
 * 📍 Chennai, India
 * ☕ Learning Python Full Stack Development with Gen Ai
-* ☁️ AWS Certified Cloud Practitioner
-* 🤖 Oracle Cloud AI Foundations Certified
 * 🌱 Currently improving Data Structures & Algorithms
 * 💼 Seeking Full Stack Developer and Software Developer opportunities
 
 ## 🛠️ Skills
 
 ### Programming Languages
-* Java
 * Python
 * SQL
   
@@ -28,6 +25,7 @@
 * React.js
 * PHP
 * MySQL
+* Django
 
 ### Cloud & Tools
 * AWS
@@ -35,15 +33,6 @@
 * Git
 * GitHub
 * VS Code
-
-## 📂 Projects
-### 🚦 E-Challan for Traffic Violation System
-A web-based application developed using PHP and MySQL to manage traffic violations digitally.
-**Tech Stack:** HTML, CSS, PHP, MySQL
-
-### 🎙️ Audio Emotion Classification
-Machine Learning project that classifies human emotions from speech audio using Python and Deep Learning.
-**Tech Stack:** Python, Machine Learning, Deep Learning
 
 ## 🏆 Certifications
 * AWS Certified Cloud Practitioner
